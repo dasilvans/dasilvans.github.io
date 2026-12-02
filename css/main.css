@@ -140,3 +140,54 @@ header .header-logo {
 .contacts-list li a:active {
   color: #827F80;
 }
+
+/* projects icon (inline svg, sized like the font icons) */
+.icon-svg {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin: 0 .2em;
+  fill: currentColor;
+  vertical-align: -0.125em;
+}
+
+/* projects page */
+header .header-logo a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.projects-list {
+  list-style: none;
+  margin: 2.4rem 0 0 0;
+  padding: 0;
+}
+.projects-list li {
+  margin: 0 0 1.8rem 0;
+}
+.projects-list a,
+.projects-list a:visited {
+  color: #010101;
+  text-decoration: none;
+}
+.projects-list a:hover,
+.projects-list a:focus {
+  color: #827F80;
+  text-decoration: none;
+}
+.projects-list .project-name {
+  display: block;
+  font-family: "montserrat-semibold", serif;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.projects-list .project-desc {
+  display: block;
+  font-family: "montserrat-light", sans-serif;
+  font-size: 0.7rem;
+  color: #4E4848;
+  text-transform: uppercase;
+  letter-spacing: 0.3rem;
+  margin-top: .4rem;
+}
